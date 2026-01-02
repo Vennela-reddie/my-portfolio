@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio | Sri Vennela</title>
+
+  <script>document.documentElement.classList.remove('no-js');</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <div class="bg-glow"></div>
+  <div class="grid-overlay"></div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="logo"></span>
+        <span id="navName">Your Name</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="cta">
+        <a class="btn" href="#projects">View Work →</a>
+        <a class="btn primary" href="./resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+        <button class="btn menu-btn" id="menuBtn" type="button" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+
+    <div class="wrap mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+
+    <!-- HERO (NO LEFT SOCIALS) -->
+    <section class="hero" id="home">
+      <div class="hero-shell hero-shell--no-rail">
+
+        <!-- Center -->
+        <div class="card hero-center reveal-scale">
+          <div class="kicker">
+            <span class="dot"></span>
+            <span id="heroStatus">Open to Work</span>
+          </div>
+
+          <div class="hero-title">
+  <div class="big-word">SOFTWARE ENGINEER -</div>
+  <div class="big-word accent">CLOUD, DEVOPS & DATA</div>
+</div>
+
+
+
+          <p class="hero-intro" id="heroSummary">Loading summary...</p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">View Projects →</a>
+            <a class="btn" id="heroLinkedIn" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a class="btn" id="heroGitHub" href="#" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+
+          <div class="meta" id="impactBadges"></div>
+        </div>
+
+        <!-- Right stats -->
+        <aside class="card hero-stats reveal-right">
+          <div class="mini">
+            <h3>Quick Info</h3>
+            <div class="stat"><b id="sideName">Name</b><span id="sideLocation">Location</span></div>
+            <div class="stat"><b>Email</b><span id="sideEmail">email</span></div>
+            <div class="stat"><b>Phone</b><span id="sidePhone">phone</span></div>
+          </div>
+
+          <div class="mini">
+            <h3>Top Skills</h3>
+            <div class="icon-row" id="topSkillChips"></div>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ABOUT (no subtitle) -->
+    <section id="about">
+      <div class="section-head section-head--clean">
+        <h2>About</h2>
+      </div>
+      <div class="tile reveal-scale">
+        <p class="p" id="aboutText">Loading about...</p>
+      </div>
+    </section>
+
+    <!-- SKILLS (no subtitle) -->
+    <section id="skills">
+      <div class="section-head section-head--clean">
+        <h2>Skills</h2>
+      </div>
+      <div class="grid-3" id="skillsGrid"></div>
+    </section>
+
+    <!-- EXPERIENCE (no subtitle) -->
+    <section id="experience">
+      <div class="section-head section-head--clean">
+        <h2>Experience</h2>
+      </div>
+      <div class="stack" id="experienceList"></div>
+    </section>
+
+    <!-- PROJECTS (no subtitle) -->
+    <section id="projects">
+      <div class="section-head section-head--clean">
+        <h2>Projects</h2>
+      </div>
+      <div class="projects" id="projectsGrid"></div>
+    </section>
+
+    <!-- EDUCATION (separate section) -->
+    <section id="education">
+      <div class="section-head section-head--clean">
+        <h2>Education</h2>
+      </div>
+      <div class="tile reveal-scale">
+        <div class="list" id="educationList"></div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS (separate section) -->
+    <section id="certifications">
+      <div class="section-head section-head--clean">
+        <h2>Certifications</h2>
+      </div>
+      <div class="tile reveal-scale">
+        <div class="list" id="certList"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-head section-head--clean">
+        <h2>Contact</h2>
+      </div>
+
+      <div class="contact">
+        <div class="tile reveal-scale">
+          <h3>Let’s connect</h3>
+          <p class="small">Email me for internships, entry roles, or project collaboration.</p>
+          <div class="tags" id="contactTags"></div>
+        </div>
+
+        <form class="tile reveal-scale" id="contactForm">
+          <h3>Message</h3>
+          <div class="form-grid">
+            <input class="input" id="name" placeholder="Your name" required />
+            <input class="input" id="email" placeholder="Your email" type="email" required />
+            <textarea class="input" id="message" placeholder="Your message" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Send Email →</button>
+            <button class="btn" type="button" id="copyEmail">Copy My Email</button>
+          </div>
+          <p class="small">No backend required.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>© <span id="year"></span> <span id="footName">Your Name</span></div>
+      <div class="footer-links">
+        <a href="#top">Back to top ↑</a>
+        <a id="footGithub" href="#" target="_blank" rel="noreferrer">GitHub</a>
+        <a id="footLinkedin" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="./resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
